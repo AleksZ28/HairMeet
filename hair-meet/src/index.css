@@ -1,0 +1,18 @@
+:root {
+  font-family: system-ui, sans-serif;
+  --primary-bg-color: #1b2021;
+  --secondary-bg-color: #313541;
+  --primary-acent-color: #685796;
+  --secondary-acent-color: #a699d4;
+  --primary-text-color: #ffffff;
+  --tertiary-bg-color: #3f424d;
+  --link-color: #ede7ff;
+}
+
+body {
+  margin: 0;
+}
+
+#app-root{
+  margin: 8px;
+}
